@@ -1,0 +1,23 @@
+body {
+  background-color: #1e293b;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+  padding-top: 100px;
+}
+.box {
+  border: 2px solid gold;
+  padding: 30px;
+  max-width: 350px;
+  margin: auto;
+  border-radius: 15px;
+}
+button {
+  background-color: gold;
+  color: black;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
